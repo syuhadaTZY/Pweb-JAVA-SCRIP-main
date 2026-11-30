@@ -1,0 +1,1 @@
+window.alert("Ini pesan js eksternal")
