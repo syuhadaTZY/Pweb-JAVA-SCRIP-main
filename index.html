@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-MKn5NWVBEuQXJE7TSKSgPUmMiSCmVTfCsR+VSSeQpHnoyJQZZFn/kBn+Ht5jZDPQ" crossorigin="anonymous">
+</head>
+<body>
+    <section id="menu">
+        <nav class="navbar sm:navbar-expand" style="background: linear-gradient(
+        120deg,
+        #e0d9d9,
+        #cec9c9,
+        #292929,
+        #555555,
+        #111111);" data-bs-theme="light">
+        <div class="container-fluid">
+            <a class="navbar-brand" href="#">Navbar</a>
+            <button class="btn-icon navbar-toggler" type="button" data-bs-toggle="drawer" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon" aria-hidden="true"></span>
+            </button>
+            <dialog class="drawer drawer-end" id="navbarNav" aria-labelledby="navbarNavLabel">
+            <div class="drawer-header">
+                <h5 class="drawer-title" id="navbarNavLabel">Menu</h5>
+                <button type="button" class="btn-close" data-bs-dismiss="drawer" aria-label="Close"></button>
+            </div>
+            <div class="drawer-body">
+                <ul class="navbar-nav">
+                <li class="nav-item">
+                    <a class="nav-link active" aria-current="page" href="#">Home</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="#slider">Slidder</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="#">Pricing</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link disabled" aria-disabled="true">Disabled</a>
+                </li>
+                </ul>
+                <form class="d-flex" role="search">
+                <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search"/>
+                <button class="btn-outline theme-success" type="submit">Search</button>
+            </form>
+            </div>
+            </dialog>
+        </div>
+        </nav>
+
+        <h1>Intro Le!</h1>
+
+    </section>
+    <section id="slider">
+        <div id="carouselPeek" class="carousel slide" data-bs-autoplay="true" style="--bs-carousel-items-peek: 3rem; --bs-carousel-items-gap: 1rem;" >
+        <div class="d-flex justify-content-between align-items-center" >
+            <div>
+            <button class="btn-icon btn-sm" type="button" data-bs-target="#carouselPeek" data-bs-slide="prev" style="--bs-carousel-control-icon-width: 1rem;">
+                <span class="carousel-icon-prev" aria-hidden="true"></span>
+                <span class="visually-hidden">Previous</span>
+            </button>
+            <button class="btn-icon btn-sm" type="button" data-bs-target="#carouselPeek" data-bs-slide="next" style="--bs-carousel-control-icon-width: 1rem;">
+                <span class="carousel-icon-next" aria-hidden="true"></span>
+                <span class="visually-hidden" >Next</span>
+            </button>
+            </div>
+        </div>
+        <div class="carousel-inner">
+            <div class="carousel-item active" data-bs-interval="2000"><img src="images/9011f35d059c50ec54aa0901e8a3efd4.jpg" class="d-block w-100 rounded-5" alt="gambar"></div>
+            <div class="carousel-item" data-bs-interval="2000"><img src="images/fa1dc3a7c45b17484d8cf7dee2785777.jpg" class="d-block w-100 rounded-5" alt="gambar"></div>
+            <div class="carousel-item active" data-bs-interval="2000"><img src="images/9011f35d059c50ec54aa0901e8a3efd4.jpg" class="d-block w-100 rounded-5" alt="gambar"></div>
+            <div class="carousel-item" data-bs-interval="2000"><img src="images/fa1dc3a7c45b17484d8cf7dee2785777.jpg" class="d-block w-100 rounded-5" alt="gambar"></div>
+            <div class="carousel-item active" data-bs-interval="2000"><img src="images/9011f35d059c50ec54aa0901e8a3efd4.jpg" class="d-block w-100 rounded-5" alt="gambar"></div>
+        </div>
+        </div>
+
+    </section>
+    <section id="produk">
+        <div class="row">
+        <div class="sm:col-6 mb-3 sm:mb-0">
+            <div class="card">
+            <div class="card-body">
+                <h4 class="card-title">Card title</h4>
+                <p class="card-text">With supporting text below as a natural lead-in to additional content.</p>
+                <a href="#" class="btn-solid theme-primary">Go somewhere</a>
+            </div>
+            </div>
+        </div>
+        <div class="sm:col-6">
+            <div class="card">
+            <div class="card-body">
+                <h4 class="card-title">Card title</h4>
+                <p class="card-text">With supporting text below as a natural lead-in to additional content.</p>
+                <a href="#" class="btn-solid theme-primary">Go somewhere</a>
+            </div>
+            </div>
+        </div>
+        </div>
+
+    </section>
+    <section id="kontak">
+
+    </section>
+    <section id="footer">
+
+    </section>
+    <script type="module" src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-+PW0IDVGGwmpaBQvcXY+W0BcpHpITFB3dSfSoGvDdHtLbrLpSbpGcvtQRM/BJpz+" crossorigin="anonymous"></script>
+</body>
+</html>
